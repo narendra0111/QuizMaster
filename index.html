@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <div class="theme-toggle">
+      <button onclick="toggleTheme()">🌙 Dark Mode</button>
+    </div>
+    <h2 id="question">Question text</h2>
+    <div class="progress-bar"><span id="progress" style="width:0%"></span></div>
+    <form id="quizForm">
+      <div id="options-container"></div>
+      <button type="button" onclick="submitAnswer()">Submit</button>
+    </form>
+    <div id="result"></div>
+    <div id="score"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
